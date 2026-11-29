@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-11-28T12:37:00.857430+00:00",
-  "cutoff": "2026-11-21",
+  "run_utc": "2026-11-29T12:50:32.021273+00:00",
+  "cutoff": "2026-11-22",
   "window_days": 7,
   "hits": [
     {
@@ -12,7 +12,7 @@
       "posted_date": "2026-11-24",
       "evidence": "Oracle HCM PostedDate",
       "in_window": true,
-      "age_days": 4
+      "age_days": 5
     },
     {
       "platform": "oracle-hcm",
@@ -23,7 +23,7 @@
       "posted_date": "2026-11-06",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 22
+      "age_days": 23
     },
     {
       "platform": "oracle-hcm",
@@ -34,7 +34,7 @@
       "posted_date": "2026-10-26",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 33
+      "age_days": 34
     },
     {
       "platform": "oracle-hcm",
@@ -45,15 +45,15 @@
       "posted_date": "2026-10-19",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 40
+      "age_days": 41
     }
   ],
   "log": [
-    "[oracle-hcm] Emirates NBD (CX_1): 37 reqs listed, 1 UAE compliance",
+    "[oracle-hcm] Emirates NBD (CX_1): 36 reqs listed, 1 UAE compliance",
     "[oracle-hcm] RAKBank (CX_1): 67 reqs listed, 0 UAE compliance",
     "[oracle-hcm] ADGM (CX_1): 20 reqs listed, 0 UAE compliance",
     "[oracle-hcm] Dubai Multi Commodities Centre: no reachable site endpoint",
-    "[oracle-hcm] Emaar (CX_1001): 4 reqs listed, 0 UAE compliance",
+    "[oracle-hcm] Emaar (CX_1001): 3 reqs listed, 0 UAE compliance",
     "[oracle-hcm] DP World (CX_1): 200 reqs listed, 0 UAE compliance",
     "[oracle-hcm] JPMorgan (CX_1001): 200 reqs listed, 0 UAE compliance",
     "[oracle-hcm] First Abu Dhabi Bank (CX_1): 83 reqs listed, 3 UAE compliance",
