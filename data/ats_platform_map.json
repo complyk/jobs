@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-01T22:25:54.074845+00:00",
+  "run_utc": "2026-12-03T03:37:04.617708+00:00",
   "employers": {
     "Accenture": [
       {
         "platform": "pinpoint",
         "slug": "accenture",
         "url": "https://accenture.pinpointhq.com/postings.json",
-        "total_jobs": 19,
+        "total_jobs": 18,
         "uae_compliance_hits": 0
       }
     ],
@@ -15,14 +15,14 @@
         "platform": "greenhouse",
         "slug": "adyen",
         "url": "https://boards-api.greenhouse.io/v1/boards/adyen/jobs",
-        "total_jobs": 239,
+        "total_jobs": 247,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse-embed",
         "slug": "adyen",
         "url": "https://api.greenhouse.io/v1/boards/adyen/embed/jobs",
-        "total_jobs": 239,
+        "total_jobs": 247,
         "uae_compliance_hits": 0
       }
     ],
@@ -31,14 +31,14 @@
         "platform": "greenhouse-embed",
         "slug": "air",
         "url": "https://api.greenhouse.io/v1/boards/air/embed/jobs",
-        "total_jobs": 35,
+        "total_jobs": 37,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse",
         "slug": "air",
         "url": "https://boards-api.greenhouse.io/v1/boards/air/jobs",
-        "total_jobs": 35,
+        "total_jobs": 37,
         "uae_compliance_hits": 0
       }
     ],
@@ -47,7 +47,16 @@
         "platform": "ashby",
         "slug": "airwallex",
         "url": "https://api.ashbyhq.com/posting-api/job-board/airwallex",
-        "total_jobs": 512,
+        "total_jobs": 513,
+        "uae_compliance_hits": 0
+      }
+    ],
+    "Al Ain Ahlia": [
+      {
+        "platform": "bamboohr",
+        "slug": "aaa",
+        "url": "https://aaa.bamboohr.com/careers/list",
+        "total_jobs": 4,
         "uae_compliance_hits": 0
       }
     ],
@@ -62,17 +71,17 @@
     ],
     "Amber Group": [
       {
-        "platform": "ashby",
-        "slug": "amber",
-        "url": "https://api.ashbyhq.com/posting-api/job-board/amber",
-        "total_jobs": 29,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "lever",
         "slug": "ambergroup",
         "url": "https://api.lever.co/v0/postings/ambergroup?mode=json",
         "total_jobs": 3,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "ashby",
+        "slug": "amber",
+        "url": "https://api.ashbyhq.com/posting-api/job-board/amber",
+        "total_jobs": 28,
         "uae_compliance_hits": 0
       },
       {
@@ -88,7 +97,7 @@
         "platform": "bamboohr",
         "slug": "amundi",
         "url": "https://amundi.bamboohr.com/careers/list",
-        "total_jobs": 8,
+        "total_jobs": 9,
         "uae_compliance_hits": 0
       }
     ],
@@ -97,7 +106,7 @@
         "platform": "lever",
         "slug": "anchorage",
         "url": "https://api.lever.co/v0/postings/anchorage?mode=json",
-        "total_jobs": 19,
+        "total_jobs": 18,
         "uae_compliance_hits": 0
       }
     ],
@@ -167,17 +176,17 @@
     ],
     "Baker Tilly": [
       {
-        "platform": "recruitee",
-        "slug": "bakertilly",
-        "url": "https://bakertilly.recruitee.com/api/offers/",
-        "total_jobs": 128,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "breezy",
         "slug": "baker",
         "url": "https://baker.breezy.hr/json",
         "total_jobs": 1,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "recruitee",
+        "slug": "bakertilly",
+        "url": "https://bakertilly.recruitee.com/api/offers/",
+        "total_jobs": 129,
         "uae_compliance_hits": 0
       }
     ],
@@ -195,14 +204,14 @@
         "platform": "greenhouse",
         "slug": "binance",
         "url": "https://boards-api.greenhouse.io/v1/boards/binance/jobs",
-        "total_jobs": 231,
+        "total_jobs": 229,
         "uae_compliance_hits": 8
       },
       {
         "platform": "greenhouse-embed",
         "slug": "binance",
         "url": "https://api.greenhouse.io/v1/boards/binance/embed/jobs",
-        "total_jobs": 231,
+        "total_jobs": 229,
         "uae_compliance_hits": 8
       },
       {
@@ -250,14 +259,14 @@
         "platform": "greenhouse-embed",
         "slug": "bitpanda",
         "url": "https://api.greenhouse.io/v1/boards/bitpanda/embed/jobs",
-        "total_jobs": 40,
+        "total_jobs": 39,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse",
         "slug": "bitpanda",
         "url": "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs",
-        "total_jobs": 40,
+        "total_jobs": 39,
         "uae_compliance_hits": 0
       }
     ],
@@ -266,38 +275,38 @@
         "platform": "bamboohr",
         "slug": "blackrock",
         "url": "https://blackrock.bamboohr.com/careers/list",
-        "total_jobs": 3,
+        "total_jobs": 4,
         "uae_compliance_hits": 0
       }
     ],
     "Bybit": [
-      {
-        "platform": "greenhouse-embed",
-        "slug": "bybit",
-        "url": "https://api.greenhouse.io/v1/boards/bybit/embed/jobs",
-        "total_jobs": 159,
-        "uae_compliance_hits": 1
-      },
       {
         "platform": "greenhouse",
         "slug": "bybit",
         "url": "https://boards-api.greenhouse.io/v1/boards/bybit/jobs",
         "total_jobs": 159,
         "uae_compliance_hits": 1
+      },
+      {
+        "platform": "greenhouse-embed",
+        "slug": "bybit",
+        "url": "https://api.greenhouse.io/v1/boards/bybit/embed/jobs",
+        "total_jobs": 159,
+        "uae_compliance_hits": 1
       }
     ],
     "Careem": [
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "careem",
-        "url": "https://boards-api.greenhouse.io/v1/boards/careem/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/careem/embed/jobs",
         "total_jobs": 9,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "careem",
-        "url": "https://api.greenhouse.io/v1/boards/careem/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/careem/jobs",
         "total_jobs": 9,
         "uae_compliance_hits": 0
       }
@@ -393,15 +402,6 @@
         "uae_compliance_hits": 0
       }
     ],
-    "Crypto Finance": [
-      {
-        "platform": "lever",
-        "slug": "crypto",
-        "url": "https://api.lever.co/v0/postings/crypto?mode=json",
-        "total_jobs": 99,
-        "uae_compliance_hits": 1
-      }
-    ],
     "Deel": [
       {
         "platform": "pinpoint",
@@ -420,17 +420,17 @@
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
-        "slug": "deliveroo",
-        "url": "https://api.greenhouse.io/v1/boards/deliveroo/embed/jobs",
-        "total_jobs": 197,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "greenhouse",
         "slug": "deliveroo",
         "url": "https://boards-api.greenhouse.io/v1/boards/deliveroo/jobs",
-        "total_jobs": 197,
+        "total_jobs": 202,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "greenhouse-embed",
+        "slug": "deliveroo",
+        "url": "https://api.greenhouse.io/v1/boards/deliveroo/embed/jobs",
+        "total_jobs": 202,
         "uae_compliance_hits": 0
       }
     ],
@@ -439,14 +439,14 @@
         "platform": "greenhouse",
         "slug": "ebury",
         "url": "https://boards-api.greenhouse.io/v1/boards/ebury/jobs",
-        "total_jobs": 175,
+        "total_jobs": 178,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse-embed",
         "slug": "ebury",
         "url": "https://api.greenhouse.io/v1/boards/ebury/embed/jobs",
-        "total_jobs": 175,
+        "total_jobs": 178,
         "uae_compliance_hits": 0
       },
       {
@@ -507,16 +507,16 @@
     ],
     "Flowdesk": [
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "flowdesk",
-        "url": "https://api.greenhouse.io/v1/boards/flowdesk/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/flowdesk/jobs",
         "total_jobs": 10,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "flowdesk",
-        "url": "https://boards-api.greenhouse.io/v1/boards/flowdesk/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/flowdesk/embed/jobs",
         "total_jobs": 10,
         "uae_compliance_hits": 0
       },
@@ -530,17 +530,24 @@
     ],
     "Forvis Mazars": [
       {
-        "platform": "greenhouse-embed",
-        "slug": "forvismazars",
-        "url": "https://api.greenhouse.io/v1/boards/forvismazars/embed/jobs",
-        "total_jobs": 90,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "greenhouse",
         "slug": "forvismazars",
         "url": "https://boards-api.greenhouse.io/v1/boards/forvismazars/jobs",
-        "total_jobs": 90,
+        "total_jobs": 89,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "greenhouse-embed",
+        "slug": "forvismazars",
+        "url": "https://api.greenhouse.io/v1/boards/forvismazars/embed/jobs",
+        "total_jobs": 89,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "recruitee",
+        "slug": "forvismazars",
+        "url": "https://forvismazars.recruitee.com/api/offers/",
+        "total_jobs": 1,
         "uae_compliance_hits": 0
       },
       {
@@ -613,6 +620,13 @@
         "url": "https://boards-api.greenhouse.io/v1/boards/galaxy/jobs",
         "total_jobs": 2,
         "uae_compliance_hits": 0
+      },
+      {
+        "platform": "bamboohr",
+        "slug": "galaxy",
+        "url": "https://galaxy.bamboohr.com/careers/list",
+        "total_jobs": 5,
+        "uae_compliance_hits": 0
       }
     ],
     "Gallagher": [
@@ -629,14 +643,14 @@
         "platform": "greenhouse",
         "slug": "gemini",
         "url": "https://boards-api.greenhouse.io/v1/boards/gemini/jobs",
-        "total_jobs": 22,
+        "total_jobs": 11,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse-embed",
         "slug": "gemini",
         "url": "https://api.greenhouse.io/v1/boards/gemini/embed/jobs",
-        "total_jobs": 22,
+        "total_jobs": 11,
         "uae_compliance_hits": 0
       }
     ],
@@ -651,17 +665,17 @@
     ],
     "Grant Thornton": [
       {
+        "platform": "recruitee",
+        "slug": "grantthornton",
+        "url": "https://grantthornton.recruitee.com/api/offers/",
+        "total_jobs": 57,
+        "uae_compliance_hits": 0
+      },
+      {
         "platform": "bamboohr",
         "slug": "grantthornton",
         "url": "https://grantthornton.bamboohr.com/careers/list",
         "total_jobs": 6,
-        "uae_compliance_hits": 0
-      },
-      {
-        "platform": "recruitee",
-        "slug": "grantthornton",
-        "url": "https://grantthornton.recruitee.com/api/offers/",
-        "total_jobs": 56,
         "uae_compliance_hits": 0
       },
       {
@@ -686,7 +700,7 @@
         "platform": "ashby",
         "slug": "hex",
         "url": "https://api.ashbyhq.com/posting-api/job-board/hex",
-        "total_jobs": 43,
+        "total_jobs": 45,
         "uae_compliance_hits": 0
       }
     ],
@@ -696,13 +710,6 @@
         "slug": "hudsongroup",
         "url": "https://api.smartrecruiters.com/v1/companies/hudsongroup/postings?limit=100",
         "total_jobs": 1,
-        "uae_compliance_hits": 0
-      },
-      {
-        "platform": "bamboohr",
-        "slug": "hudson",
-        "url": "https://hudson.bamboohr.com/careers/list",
-        "total_jobs": 54,
         "uae_compliance_hits": 0
       }
     ],
@@ -770,7 +777,7 @@
         "platform": "ashby",
         "slug": "keyrock",
         "url": "https://api.ashbyhq.com/posting-api/job-board/keyrock",
-        "total_jobs": 11,
+        "total_jobs": 12,
         "uae_compliance_hits": 0
       }
     ],
@@ -840,6 +847,13 @@
         "url": "https://api.smartrecruiters.com/v1/companies/mazars/postings?limit=100",
         "total_jobs": 100,
         "uae_compliance_hits": 0
+      },
+      {
+        "platform": "recruitee",
+        "slug": "mazars",
+        "url": "https://mazars.recruitee.com/api/offers/",
+        "total_jobs": 1,
+        "uae_compliance_hits": 0
       }
     ],
     "Meta": [
@@ -885,16 +899,16 @@
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "multipliercareers",
-        "url": "https://api.greenhouse.io/v1/boards/multipliercareers/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/multipliercareers/jobs",
         "total_jobs": 1,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "multipliercareers",
-        "url": "https://boards-api.greenhouse.io/v1/boards/multipliercareers/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/multipliercareers/embed/jobs",
         "total_jobs": 1,
         "uae_compliance_hits": 0
       }
@@ -904,29 +918,29 @@
         "platform": "greenhouse",
         "slug": "nasdaq",
         "url": "https://boards-api.greenhouse.io/v1/boards/nasdaq/jobs",
-        "total_jobs": 26,
+        "total_jobs": 29,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse-embed",
         "slug": "nasdaq",
         "url": "https://api.greenhouse.io/v1/boards/nasdaq/embed/jobs",
-        "total_jobs": 26,
+        "total_jobs": 29,
         "uae_compliance_hits": 0
       }
     ],
     "National Bank of Fujairah": [
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "national",
-        "url": "https://api.greenhouse.io/v1/boards/national/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/national/jobs",
         "total_jobs": 2,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "national",
-        "url": "https://boards-api.greenhouse.io/v1/boards/national/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/national/embed/jobs",
         "total_jobs": 2,
         "uae_compliance_hits": 0
       }
@@ -936,7 +950,7 @@
         "platform": "lever",
         "slug": "nium",
         "url": "https://api.lever.co/v0/postings/nium?mode=json",
-        "total_jobs": 38,
+        "total_jobs": 37,
         "uae_compliance_hits": 0
       },
       {
@@ -949,17 +963,17 @@
     ],
     "NymCard": [
       {
-        "platform": "bamboohr",
-        "slug": "nymcard",
-        "url": "https://nymcard.bamboohr.com/careers/list",
-        "total_jobs": 1,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "pinpoint",
         "slug": "nymcard",
         "url": "https://nymcard.pinpointhq.com/postings.json",
         "total_jobs": 4,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "bamboohr",
+        "slug": "nymcard",
+        "url": "https://nymcard.bamboohr.com/careers/list",
+        "total_jobs": 1,
         "uae_compliance_hits": 0
       }
     ],
@@ -968,14 +982,14 @@
         "platform": "greenhouse-embed",
         "slug": "okx",
         "url": "https://api.greenhouse.io/v1/boards/okx/embed/jobs",
-        "total_jobs": 390,
+        "total_jobs": 398,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse",
         "slug": "okx",
         "url": "https://boards-api.greenhouse.io/v1/boards/okx/jobs",
-        "total_jobs": 390,
+        "total_jobs": 398,
         "uae_compliance_hits": 0
       }
     ],
@@ -988,17 +1002,17 @@
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
-        "slug": "oliver",
-        "url": "https://api.greenhouse.io/v1/boards/oliver/embed/jobs",
-        "total_jobs": 38,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "greenhouse",
         "slug": "oliver",
         "url": "https://boards-api.greenhouse.io/v1/boards/oliver/jobs",
-        "total_jobs": 38,
+        "total_jobs": 36,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "greenhouse-embed",
+        "slug": "oliver",
+        "url": "https://api.greenhouse.io/v1/boards/oliver/embed/jobs",
+        "total_jobs": 36,
         "uae_compliance_hits": 0
       }
     ],
@@ -1032,7 +1046,16 @@
         "platform": "ashby",
         "slug": "paxos",
         "url": "https://api.ashbyhq.com/posting-api/job-board/paxos",
-        "total_jobs": 25,
+        "total_jobs": 26,
+        "uae_compliance_hits": 0
+      }
+    ],
+    "PayPal": [
+      {
+        "platform": "workday",
+        "slug": "paypal/jobs",
+        "url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+        "total_jobs": 20,
         "uae_compliance_hits": 0
       }
     ],
@@ -1041,21 +1064,21 @@
         "platform": "greenhouse",
         "slug": "payoneer",
         "url": "https://boards-api.greenhouse.io/v1/boards/payoneer/jobs",
-        "total_jobs": 97,
+        "total_jobs": 96,
         "uae_compliance_hits": 0
       },
       {
         "platform": "greenhouse-embed",
         "slug": "payoneer",
         "url": "https://api.greenhouse.io/v1/boards/payoneer/embed/jobs",
-        "total_jobs": 97,
+        "total_jobs": 96,
         "uae_compliance_hits": 0
       },
       {
         "platform": "careersite-generic",
         "slug": "payoneer",
         "url": "https://careers.payoneer.com/",
-        "total_jobs": 97,
+        "total_jobs": 96,
         "uae_compliance_hits": 0
       }
     ],
@@ -1064,7 +1087,7 @@
         "platform": "recruitee",
         "slug": "property",
         "url": "https://property.recruitee.com/api/offers/",
-        "total_jobs": 13,
+        "total_jobs": 15,
         "uae_compliance_hits": 0
       }
     ],
@@ -1079,16 +1102,16 @@
     ],
     "RAK Insurance": [
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "rak",
-        "url": "https://boards-api.greenhouse.io/v1/boards/rak/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/rak/embed/jobs",
         "total_jobs": 7,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "rak",
-        "url": "https://api.greenhouse.io/v1/boards/rak/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/rak/jobs",
         "total_jobs": 7,
         "uae_compliance_hits": 0
       }
@@ -1120,17 +1143,17 @@
     ],
     "Ripple": [
       {
-        "platform": "greenhouse",
-        "slug": "ripple",
-        "url": "https://boards-api.greenhouse.io/v1/boards/ripple/jobs",
-        "total_jobs": 102,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "greenhouse-embed",
         "slug": "ripple",
         "url": "https://api.greenhouse.io/v1/boards/ripple/embed/jobs",
-        "total_jobs": 102,
+        "total_jobs": 101,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "greenhouse",
+        "slug": "ripple",
+        "url": "https://boards-api.greenhouse.io/v1/boards/ripple/jobs",
+        "total_jobs": 101,
         "uae_compliance_hits": 0
       }
     ],
@@ -1179,33 +1202,33 @@
     ],
     "Spencer Stuart": [
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "spencer",
-        "url": "https://boards-api.greenhouse.io/v1/boards/spencer/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/spencer/embed/jobs",
         "total_jobs": 3,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "spencer",
-        "url": "https://api.greenhouse.io/v1/boards/spencer/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/spencer/jobs",
         "total_jobs": 3,
         "uae_compliance_hits": 0
       }
     ],
     "Stripe": [
       {
-        "platform": "greenhouse-embed",
-        "slug": "stripe",
-        "url": "https://api.greenhouse.io/v1/boards/stripe/embed/jobs",
-        "total_jobs": 765,
-        "uae_compliance_hits": 0
-      },
-      {
         "platform": "greenhouse",
         "slug": "stripe",
         "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs",
-        "total_jobs": 765,
+        "total_jobs": 761,
+        "uae_compliance_hits": 0
+      },
+      {
+        "platform": "greenhouse-embed",
+        "slug": "stripe",
+        "url": "https://api.greenhouse.io/v1/boards/stripe/embed/jobs",
+        "total_jobs": 761,
         "uae_compliance_hits": 0
       }
     ],
@@ -1214,7 +1237,7 @@
         "platform": "smartrecruiters",
         "slug": "swissquote",
         "url": "https://api.smartrecruiters.com/v1/companies/swissquote/postings?limit=100",
-        "total_jobs": 36,
+        "total_jobs": 38,
         "uae_compliance_hits": 0
       }
     ],
@@ -1223,14 +1246,14 @@
         "platform": "pinpoint",
         "slug": "tabby",
         "url": "https://tabby.pinpointhq.com/postings.json",
-        "total_jobs": 59,
+        "total_jobs": 57,
         "uae_compliance_hits": 0
       },
       {
         "platform": "pinpoint",
         "slug": "tabby",
         "url": "https://tabby.pinpointhq.com/postings.json",
-        "total_jobs": 59,
+        "total_jobs": 57,
         "uae_compliance_hits": 0
       }
     ],
@@ -1269,7 +1292,7 @@
         "platform": "recruitee",
         "slug": "tether",
         "url": "https://tether.recruitee.com/api/offers/",
-        "total_jobs": 206,
+        "total_jobs": 211,
         "uae_compliance_hits": 2
       }
     ],
@@ -1278,7 +1301,7 @@
         "platform": "ashby",
         "slug": "thndr",
         "url": "https://api.ashbyhq.com/posting-api/job-board/thndr",
-        "total_jobs": 19,
+        "total_jobs": 20,
         "uae_compliance_hits": 0
       },
       {
@@ -1291,16 +1314,16 @@
     ],
     "Thunes": [
       {
-        "platform": "greenhouse",
+        "platform": "greenhouse-embed",
         "slug": "thunes",
-        "url": "https://boards-api.greenhouse.io/v1/boards/thunes/jobs",
+        "url": "https://api.greenhouse.io/v1/boards/thunes/embed/jobs",
         "total_jobs": 36,
         "uae_compliance_hits": 0
       },
       {
-        "platform": "greenhouse-embed",
+        "platform": "greenhouse",
         "slug": "thunes",
-        "url": "https://api.greenhouse.io/v1/boards/thunes/embed/jobs",
+        "url": "https://boards-api.greenhouse.io/v1/boards/thunes/jobs",
         "total_jobs": 36,
         "uae_compliance_hits": 0
       }
@@ -1328,7 +1351,7 @@
         "platform": "ashby",
         "slug": "union",
         "url": "https://api.ashbyhq.com/posting-api/job-board/union",
-        "total_jobs": 1,
+        "total_jobs": 2,
         "uae_compliance_hits": 0
       }
     ],
