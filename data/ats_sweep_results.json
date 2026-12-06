@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-05T12:44:20.726412+00:00",
+  "run_utc": "2026-12-06T12:42:30.023795+00:00",
   "window_days": 7,
-  "cutoff": "2026-11-28",
+  "cutoff": "2026-11-29",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 4
+      "age_days": 5
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 9
+      "age_days": 10
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-11-24",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-11-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 16
+      "age_days": 17
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 25
+      "age_days": 26
     },
     {
       "source": "greenhouse",
@@ -67,7 +67,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 43
+      "age_days": 44
     },
     {
       "source": "board:gulftalent-compliance",
@@ -233,17 +233,6 @@
       "evidence": "no date in extracted listing",
       "in_window": false,
       "age_days": null
-    },
-    {
-      "source": "board:naukrigulf-compliance",
-      "company": "naukrigulf",
-      "title": "Compliance Manager Jobs in UAE(https://www.naukrigulf.com/compliance-manager-jobs-in-uae \"Compliance Manager Jobs in",
-      "location": "UAE",
-      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-uae \"Compliance Manager Jobs in UAE\"",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
     }
   ],
   "log": [
@@ -260,7 +249,7 @@
     "[ashby] flowdesk: HTTP 404",
     "[ashby] fuze: HTTP 404",
     "[ashby] hubpay: HTTP 404",
-    "[ashby] keyrock: ok (12 jobs, 0 UAE)",
+    "[ashby] keyrock: ok (13 jobs, 0 UAE)",
     "[ashby] lemon: HTTP 404",
     "[ashby] mamo: HTTP 404",
     "[ashby] mercury: ok (0 jobs, 0 UAE)",
@@ -286,7 +275,7 @@
     "[board] bayt-mlro: FAILED (datacenter IP blocked; proxies unavailable)",
     "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
     "[board] gulftalent-compliance: ok via r.jina.ai (8 in-scope lines)",
-    "[board] naukrigulf-compliance: ok via r.jina.ai (12 in-scope lines)",
+    "[board] naukrigulf-compliance: ok via r.jina.ai (11 in-scope lines)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
     "[greenhouse] airwallexglobal: HTTP 404",
@@ -300,7 +289,7 @@
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
     "[greenhouse] bitgo: ok (60 jobs, 0 UAE)",
-    "[greenhouse] bybit: ok (158 jobs, 61 UAE)",
+    "[greenhouse] bybit: ok (159 jobs, 65 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
     "[greenhouse] chainalysis: HTTP 404",
@@ -353,11 +342,11 @@
     "[greenhouse] network-international: HTTP 404",
     "[greenhouse] nium: HTTP 404",
     "[greenhouse] noon: HTTP 404",
-    "[greenhouse] okx: ok (402 jobs, 2 UAE)",
+    "[greenhouse] okx: ok (400 jobs, 2 UAE)",
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
-    "[greenhouse] payoneer: ok (102 jobs, 0 UAE)",
+    "[greenhouse] payoneer: ok (101 jobs, 0 UAE)",
     "[greenhouse] paysafe: HTTP 404",
     "[greenhouse] pepperstone: HTTP 404",
     "[greenhouse] pinelabs: HTTP 404",
@@ -379,7 +368,7 @@
     "[greenhouse] swvl: HTTP 404",
     "[greenhouse] tabby: HTTP 404",
     "[greenhouse] talabat: HTTP 404",
-    "[greenhouse] tamara: ok (36 jobs, 9 UAE)",
+    "[greenhouse] tamara: ok (34 jobs, 8 UAE)",
     "[greenhouse] telr: HTTP 404",
     "[greenhouse] thinkmarkets: HTTP 404",
     "[greenhouse] thunes: ok (39 jobs, 1 UAE)",
@@ -471,8 +460,8 @@
     "[workday] aon/Aon: no reachable endpoint",
     "[workday] baml/BankofAmerica: no reachable endpoint",
     "[workday] barclays/External: no reachable endpoint",
-    "[workday] citi/2: no reachable endpoint",
-    "[workday] db/DBWebsite: no reachable endpoint",
+    "[workday] citi/2: ok (20 jobs, 0 UAE)",
+    "[workday] db/DBWebsite: ok (20 jobs, 0 UAE)",
     "[workday] gs/Goldman: no reachable endpoint",
     "[workday] hsbc/External: no reachable endpoint",
     "[workday] jpmc/jpmc: no reachable endpoint",
