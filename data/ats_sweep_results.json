@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-06T12:42:30.023795+00:00",
+  "run_utc": "2026-12-07T14:21:16.747818+00:00",
   "window_days": 7,
-  "cutoff": "2026-11-29",
+  "cutoff": "2026-11-30",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 5
+      "age_days": 6
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 10
+      "age_days": 12
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-11-24",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 11
+      "age_days": 12
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-11-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 17
+      "age_days": 18
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 26
+      "age_days": 27
     },
     {
       "source": "greenhouse",
@@ -67,91 +67,14 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 44
+      "age_days": 45
     },
     {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253)!Image 6:",
+      "source": "board:bayt-head-compliance",
+      "company": "bayt",
+      "title": "URL Source: https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
       "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250)!Image 8:",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance(https://www.gulftalent.com/uae/jobs/head-of-compliance-638249)!Image 10: Easy Apply(https://www.gul",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-638249",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| IT Compliance Manager(https://www.gulftalent.com/uae/jobs/it-compliance-manager-646152) AIQU(https://www.gulftalent.co",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/it-compliance-manager-646152",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Compliance Manager(https://www.gulftalent.com/uae/jobs/compliance-manager-650627) Emirates Investment Authority | Abu",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/compliance-manager-650627",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Vice President and Head of Compliance and Surveillance(https://www.gulftalent.com/uae/jobs/vice-president-and-head-of-",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/vice-president-and-head-of-compliance-and-surveillance-648131",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance and MLRO(https://www.gulftalent.com/uae/jobs/head-of-compliance-and-mlro-647365) Michael Page | Dub",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-and-mlro-647365",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Deputy Head of Compliance and MLRO(https://www.gulftalent.com/uae/jobs/deputy-head-of-compliance-and-mlro-645123) capi",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/deputy-head-of-compliance-and-mlro-645123",
+      "url": "https://www.bayt.com/favicon.ico",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -182,9 +105,9 @@
     {
       "source": "board:naukrigulf-compliance",
       "company": "naukrigulf",
-      "title": "Compliance Manager Arrowpoint Investment Partners (Singapore) Pte. Ltd.(https://www.naukrigulf.com/compliance-manager-jo",
+      "title": "!Image 24: Nestle(https://static.naukimg.com/ni/nipjp/10001828/10001828_srp.gif)Associate Director, Legal & Compliance(h",
       "location": "UAE",
-      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-arrowpoint-investment-partners-pte-ltd-7-to-10-years-n-cd-40006232-jid-041226500415",
+      "url": "https://static.naukimg.com/ni/nipjp/10001828/10001828_srp.gif",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -193,9 +116,9 @@
     {
       "source": "board:naukrigulf-compliance",
       "company": "naukrigulf",
-      "title": "!Image 24: Nestle(https://static.naukimg.com/ni/nipjp/10001828/10001828_srp.gif)Associate Director, Legal & Compliance(h",
+      "title": "Compliance Manager Arrowpoint Investment Partners (Singapore) Pte. Ltd.(https://www.naukrigulf.com/compliance-manager-jo",
       "location": "UAE",
-      "url": "https://static.naukimg.com/ni/nipjp/10001828/10001828_srp.gif",
+      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-arrowpoint-investment-partners-pte-ltd-7-to-10-years-n-cd-40006232-jid-041226500415",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -233,11 +156,22 @@
       "evidence": "no date in extracted listing",
       "in_window": false,
       "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Compliance Manager Jobs in UAE(https://www.naukrigulf.com/compliance-manager-jobs-in-uae \"Compliance Manager Jobs in",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-uae \"Compliance Manager Jobs in UAE\"",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
     }
   ],
   "log": [
     "[ashby] LeanTech: ok (7 jobs, 4 UAE)",
-    "[ashby] airwallex: ok (519 jobs, 2 UAE)",
+    "[ashby] airwallex: ok (520 jobs, 2 UAE)",
     "[ashby] alloy: HTTP 404",
     "[ashby] belo: HTTP 404",
     "[ashby] bitso: HTTP 404",
@@ -245,7 +179,7 @@
     "[ashby] buenbit: HTTP 404",
     "[ashby] chainalysis: HTTP 404",
     "[ashby] deribit: HTTP 404",
-    "[ashby] elliptic: ok (22 jobs, 0 UAE)",
+    "[ashby] elliptic: ok (23 jobs, 0 UAE)",
     "[ashby] flowdesk: HTTP 404",
     "[ashby] fuze: HTTP 404",
     "[ashby] hubpay: HTTP 404",
@@ -257,9 +191,9 @@
     "[ashby] nymcard: HTTP 404",
     "[ashby] onfido: HTTP 404",
     "[ashby] persona: ok (9 jobs, 0 UAE)",
-    "[ashby] ramp: ok (185 jobs, 0 UAE)",
+    "[ashby] ramp: ok (184 jobs, 0 UAE)",
     "[ashby] ripio: HTTP 404",
-    "[ashby] sardine: ok (39 jobs, 1 UAE)",
+    "[ashby] sardine: ok (38 jobs, 1 UAE)",
     "[ashby] socure: ok (81 jobs, 0 UAE)",
     "[ashby] sumsub: HTTP 404",
     "[ashby] tabby: HTTP 404",
@@ -271,11 +205,11 @@
     "[ashby] ziina: ok (10 jobs, 10 UAE)",
     "[ashby] zodia: HTTP 404",
     "[board] bayt-head-aml: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] bayt-head-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
+    "[board] bayt-head-compliance: ok via r.jina.ai (1 in-scope lines)",
     "[board] bayt-mlro: FAILED (datacenter IP blocked; proxies unavailable)",
     "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
-    "[board] gulftalent-compliance: ok via r.jina.ai (8 in-scope lines)",
-    "[board] naukrigulf-compliance: ok via r.jina.ai (11 in-scope lines)",
+    "[board] gulftalent-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
+    "[board] naukrigulf-compliance: ok via r.jina.ai (12 in-scope lines)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
     "[greenhouse] airwallexglobal: HTTP 404",
@@ -285,11 +219,11 @@
     "[greenhouse] axitrader: HTTP 404",
     "[greenhouse] baraka: HTTP 404",
     "[greenhouse] bayut: HTTP 404",
-    "[greenhouse] binance: ok (222 jobs, 51 UAE)",
+    "[greenhouse] binance: ok (224 jobs, 51 UAE)",
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
-    "[greenhouse] bitgo: ok (60 jobs, 0 UAE)",
-    "[greenhouse] bybit: ok (159 jobs, 65 UAE)",
+    "[greenhouse] bitgo: ok (59 jobs, 0 UAE)",
+    "[greenhouse] bybit: ok (154 jobs, 65 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
     "[greenhouse] chainalysis: HTTP 404",
@@ -314,7 +248,7 @@
     "[greenhouse] fetchr: HTTP 404",
     "[greenhouse] fireblocks: ok (36 jobs, 0 UAE)",
     "[greenhouse] flowtraders: ok (45 jobs, 0 UAE)",
-    "[greenhouse] fxpro: ok (45 jobs, 4 UAE)",
+    "[greenhouse] fxpro: ok (47 jobs, 4 UAE)",
     "[greenhouse] g42ai: HTTP 404",
     "[greenhouse] galaxydigital: HTTP 404",
     "[greenhouse] gateio: HTTP 404",
@@ -325,7 +259,7 @@
     "[greenhouse] huda: HTTP 404",
     "[greenhouse] ifxpayments: HTTP 404",
     "[greenhouse] ig-group: HTTP 404",
-    "[greenhouse] imc: ok (142 jobs, 0 UAE)",
+    "[greenhouse] imc: ok (141 jobs, 0 UAE)",
     "[greenhouse] interactivebrokers: HTTP 404",
     "[greenhouse] investcorp: HTTP 404",
     "[greenhouse] keyrock: HTTP 404",
@@ -342,7 +276,7 @@
     "[greenhouse] network-international: HTTP 404",
     "[greenhouse] nium: HTTP 404",
     "[greenhouse] noon: HTTP 404",
-    "[greenhouse] okx: ok (400 jobs, 2 UAE)",
+    "[greenhouse] okx: ok (405 jobs, 2 UAE)",
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
@@ -383,7 +317,7 @@
     "[lever] bitfury: HTTP 404",
     "[lever] bitoasis: HTTP 404",
     "[lever] bitpanda: HTTP 404",
-    "[lever] capital: ok (29 jobs, 3 UAE)",
+    "[lever] capital: ok (30 jobs, 3 UAE)",
     "[lever] careem: HTTP 404",
     "[lever] cashew: HTTP 404",
     "[lever] complyadvantage: HTTP 404",
@@ -460,8 +394,8 @@
     "[workday] aon/Aon: no reachable endpoint",
     "[workday] baml/BankofAmerica: no reachable endpoint",
     "[workday] barclays/External: no reachable endpoint",
-    "[workday] citi/2: ok (20 jobs, 0 UAE)",
-    "[workday] db/DBWebsite: ok (20 jobs, 0 UAE)",
+    "[workday] citi/2: no reachable endpoint",
+    "[workday] db/DBWebsite: no reachable endpoint",
     "[workday] gs/Goldman: no reachable endpoint",
     "[workday] hsbc/External: no reachable endpoint",
     "[workday] jpmc/jpmc: no reachable endpoint",
