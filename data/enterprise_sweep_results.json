@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-10T19:06:11.724940+00:00",
-  "cutoff": "2026-12-03",
+  "run_utc": "2026-12-11T20:20:28.351991+00:00",
+  "cutoff": "2026-12-04",
   "window_days": 7,
   "hits": [
     {
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-09",
       "evidence": "Oracle HCM PostedDate",
       "in_window": true,
-      "age_days": 1
+      "age_days": 2
     },
     {
       "platform": "oracle-hcm",
@@ -22,8 +22,8 @@
       "url": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1022",
       "posted_date": "2026-12-04",
       "evidence": "Oracle HCM PostedDate",
-      "in_window": true,
-      "age_days": 6
+      "in_window": false,
+      "age_days": 7
     },
     {
       "platform": "oracle-hcm",
@@ -34,12 +34,12 @@
       "posted_date": "2026-10-19",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 52
+      "age_days": 53
     }
   ],
   "log": [
-    "[oracle-hcm] Emirates NBD (CX_1): 37 reqs listed, 0 UAE compliance",
-    "[oracle-hcm] RAKBank (CX_1): 58 reqs listed, 1 UAE compliance",
+    "[oracle-hcm] Emirates NBD (CX_1): 33 reqs listed, 0 UAE compliance",
+    "[oracle-hcm] RAKBank (CX_1): 60 reqs listed, 1 UAE compliance",
     "[oracle-hcm] ADGM (CX_1): 20 reqs listed, 0 UAE compliance",
     "[oracle-hcm] Dubai Multi Commodities Centre: no reachable site endpoint",
     "[oracle-hcm] Emaar (CX_1001): 1 reqs listed, 0 UAE compliance",
