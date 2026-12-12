@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-11T20:14:37.960667+00:00",
+  "run_utc": "2026-12-12T19:01:41.209686+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-04",
+  "cutoff": "2026-12-05",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 0
+      "age_days": 1
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 11
+      "age_days": 12
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 16
+      "age_days": 17
     },
     {
       "source": "greenhouse",
@@ -75,7 +75,7 @@
       "title": "!Image 34: OKX(https://static.naukimg.com/ni/nipjp/40000332/40000332_srp.gif)Head of Compliance, EU & UK OKX(https://www",
       "location": "UAE",
       "url": "https://static.naukimg.com/ni/nipjp/40000332/40000332_srp.gif",
-      "posted_date": "2026-11-11",
+      "posted_date": "2026-11-12",
       "evidence": "listing text '30+ days ago' via r.jina.ai (approximate)",
       "in_window": false,
       "age_days": 30
@@ -85,8 +85,8 @@
       "company": "naukrigulf",
       "title": "Lead compliance program across Europe and UK, managing teams, ensuring regulatory adherence, and utilizing data and auto",
       "location": "UAE",
-      "url": "https://static.naukimg.com/ni/nistatic/nife/img/269426/269426_280x100.gif",
-      "posted_date": "2026-11-11",
+      "url": "https://static.naukimg.com/ni/nistatic/nife/img/24317/24317_280x100.gif",
+      "posted_date": "2026-11-12",
       "evidence": "listing text '30+ days ago' via r.jina.ai (approximate)",
       "in_window": false,
       "age_days": 30
@@ -100,7 +100,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 32
+      "age_days": 33
     },
     {
       "source": "greenhouse",
@@ -111,7 +111,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 49
+      "age_days": 50
     },
     {
       "source": "board:gulftalent-compliance",
@@ -160,9 +160,9 @@
     {
       "source": "board:gulftalent-compliance",
       "company": "gulftalent",
-      "title": "| IT Compliance Manager(https://www.gulftalent.com/uae/jobs/it-compliance-manager-646152) AIQU(https://www.gulftalent.co",
+      "title": "| Head of Legal and Compliance(https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670) Weekday AI | Dub",
       "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/it-compliance-manager-646152",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -281,7 +281,7 @@
   ],
   "log": [
     "[ashby] LeanTech: ok (6 jobs, 3 UAE)",
-    "[ashby] airwallex: ok (528 jobs, 2 UAE)",
+    "[ashby] airwallex: ok (526 jobs, 2 UAE)",
     "[ashby] alloy: HTTP 404",
     "[ashby] belo: HTTP 404",
     "[ashby] bitso: HTTP 404",
@@ -301,7 +301,7 @@
     "[ashby] nymcard: HTTP 404",
     "[ashby] onfido: HTTP 404",
     "[ashby] persona: ok (9 jobs, 0 UAE)",
-    "[ashby] ramp: ok (184 jobs, 0 UAE)",
+    "[ashby] ramp: ok (185 jobs, 0 UAE)",
     "[ashby] ripio: HTTP 404",
     "[ashby] sardine: ok (33 jobs, 1 UAE)",
     "[ashby] socure: ok (73 jobs, 0 UAE)",
@@ -309,7 +309,7 @@
     "[ashby] tabby: HTTP 404",
     "[ashby] tarabut: HTTP 404",
     "[ashby] trmlabs: HTTP 404",
-    "[ashby] trulioo: ok (20 jobs, 0 UAE)",
+    "[ashby] trulioo: ok (22 jobs, 0 UAE)",
     "[ashby] unit: ok (1 jobs, 0 UAE)",
     "[ashby] veriff: HTTP 404",
     "[ashby] ziina: ok (10 jobs, 10 UAE)",
@@ -332,7 +332,7 @@
     "[greenhouse] binance: ok (231 jobs, 51 UAE)",
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
-    "[greenhouse] bitgo: ok (53 jobs, 0 UAE)",
+    "[greenhouse] bitgo: ok (52 jobs, 0 UAE)",
     "[greenhouse] bybit: ok (162 jobs, 64 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
@@ -390,7 +390,7 @@
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
-    "[greenhouse] payoneer: ok (94 jobs, 1 UAE)",
+    "[greenhouse] payoneer: ok (93 jobs, 1 UAE)",
     "[greenhouse] paysafe: HTTP 404",
     "[greenhouse] pepperstone: HTTP 404",
     "[greenhouse] pinelabs: HTTP 404",
@@ -407,7 +407,7 @@
     "[greenhouse] shuaacapital: HTTP 404",
     "[greenhouse] space42: HTTP 404",
     "[greenhouse] stashaway: HTTP 404",
-    "[greenhouse] stripe: ok (730 jobs, 0 UAE)",
+    "[greenhouse] stripe: ok (733 jobs, 0 UAE)",
     "[greenhouse] swissquote: HTTP 404",
     "[greenhouse] swvl: HTTP 404",
     "[greenhouse] tabby: HTTP 404",
@@ -504,14 +504,14 @@
     "[workday] aon/Aon: no reachable endpoint",
     "[workday] baml/BankofAmerica: no reachable endpoint",
     "[workday] barclays/External: no reachable endpoint",
-    "[workday] citi/2: ok (20 jobs, 0 UAE)",
+    "[workday] citi/2: no reachable endpoint",
     "[workday] db/DBWebsite: no reachable endpoint",
     "[workday] gs/Goldman: no reachable endpoint",
     "[workday] hsbc/External: no reachable endpoint",
     "[workday] jpmc/jpmc: no reachable endpoint",
     "[workday] kpmg/KPMG: no reachable endpoint",
     "[workday] marsh/MMC: no reachable endpoint",
-    "[workday] mastercard/CorporateCareers: no reachable endpoint",
+    "[workday] mastercard/CorporateCareers: ok (20 jobs, 1 UAE)",
     "[workday] mufg/MUFG: no reachable endpoint",
     "[workday] natwest/NatWest: no reachable endpoint",
     "[workday] pwc/Global_Experienced_Careers: no reachable endpoint",
