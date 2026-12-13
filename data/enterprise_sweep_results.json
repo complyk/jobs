@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-12T19:10:14.797508+00:00",
-  "cutoff": "2026-12-05",
+  "run_utc": "2026-12-13T18:43:02.885855+00:00",
+  "cutoff": "2026-12-06",
   "window_days": 7,
   "hits": [
     {
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-09",
       "evidence": "Oracle HCM PostedDate",
       "in_window": true,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "platform": "oracle-hcm",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-04",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 8
+      "age_days": 9
     },
     {
       "platform": "oracle-hcm",
@@ -34,7 +34,7 @@
       "posted_date": "2026-10-19",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 54
+      "age_days": 55
     }
   ],
   "log": [
@@ -45,7 +45,7 @@
     "[oracle-hcm] Emaar (CX_1001): 1 reqs listed, 0 UAE compliance",
     "[oracle-hcm] DP World (CX_1): 200 reqs listed, 1 UAE compliance",
     "[oracle-hcm] JPMorgan (CX_1001): 200 reqs listed, 0 UAE compliance",
-    "[oracle-hcm] First Abu Dhabi Bank (CX_1): 83 reqs listed, 1 UAE compliance",
+    "[oracle-hcm] First Abu Dhabi Bank (CX_1): 82 reqs listed, 1 UAE compliance",
     "[oracle-hcm] Abu Dhabi Islamic Bank: no reachable site endpoint",
     "[oracle-hcm] Mashreq: no reachable site endpoint",
     "[successfactors] Pictet: page ok, 0 UAE compliance",
