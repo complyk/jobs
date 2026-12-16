@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-15T23:54:56.448029+00:00",
+  "run_utc": "2026-12-16T14:57:24.097892+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-08",
+  "cutoff": "2026-12-09",
   "hits": [
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 4
+      "age_days": 5
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 7
+      "age_days": 8
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 20
+      "age_days": 21
     },
     {
       "source": "greenhouse",
@@ -89,7 +89,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 36
+      "age_days": 37
     },
     {
       "source": "greenhouse",
@@ -100,7 +100,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 53
+      "age_days": 54
     },
     {
       "source": "greenhouse",
@@ -111,18 +111,7 @@
       "posted_date": "2026-10-21",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 55
-    },
-    {
-      "source": "board:bayt-head-aml",
-      "company": "bayt",
-      "title": "URL Source: https://www.bayt.com/en/uae/jobs/head-of-aml-jobs/",
-      "location": "UAE",
-      "url": "https://www.bayt.com/favicon.ico",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
+      "age_days": 56
     },
     {
       "source": "board:naukrigulf-compliance",
@@ -149,7 +138,7 @@
     {
       "source": "board:naukrigulf-compliance",
       "company": "naukrigulf",
-      "title": "!Image 21: Dicetek LLC (https://static.naukimg.com/ni/nipjp/41691/41691_srp.gif)Senior Compliance Officer(https://www.na",
+      "title": "!Image 22: Dicetek LLC (https://static.naukimg.com/ni/nipjp/41691/41691_srp.gif)Senior Compliance Officer(https://www.na",
       "location": "UAE",
       "url": "https://static.naukimg.com/ni/nipjp/41691/41691_srp.gif",
       "posted_date": null,
@@ -160,9 +149,20 @@
     {
       "source": "board:naukrigulf-compliance",
       "company": "naukrigulf",
-      "title": "!Image 26: LVMH(https://static.naukimg.com/ni/nipjp/10002615/10002615_srp.gif)Compliance Manager(https://www.naukrigulf.",
+      "title": "!Image 27: LVMH(https://static.naukimg.com/ni/nipjp/10002615/10002615_srp.gif)Compliance Manager(https://www.naukrigulf.",
       "location": "UAE",
       "url": "https://static.naukimg.com/ni/nipjp/10002615/10002615_srp.gif",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "The Compliance Manager ensures product compliance, advises on regulatory processes, and manages a team while possessing",
+      "location": "UAE",
+      "url": "https://static.naukimg.com/ni/nipjp/40005428/40005428_srp.gif",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -182,20 +182,9 @@
     {
       "source": "board:naukrigulf-compliance",
       "company": "naukrigulf",
-      "title": "Head Legal and Compliance Client of Weekday AI(https://www.naukrigulf.com/head-legal-and-compliance-jobs-in-dubai-uae-in",
+      "title": "Compliance Manager Client of Betting Jobs(https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-client-of-b",
       "location": "UAE",
-      "url": "https://www.naukrigulf.com/head-legal-and-compliance-jobs-in-dubai-uae-in-client-of-weekday-ai-12-to-17-years-n-cd-50000537-jid-141226500134",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:naukrigulf-compliance",
-      "company": "naukrigulf",
-      "title": "Lead legal strategy and compliance, manage contracts and litigation, develop policies, and provide legal advice while en",
-      "location": "UAE",
-      "url": "https://static.naukimg.com/ni/nipjp/10005922/10005922_srp.gif",
+      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-client-of-betting-jobs-1-to-6-years-n-cd-50000311-jid-161226500435",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -226,7 +215,7 @@
   ],
   "log": [
     "[ashby] LeanTech: ok (6 jobs, 3 UAE)",
-    "[ashby] airwallex: ok (529 jobs, 2 UAE)",
+    "[ashby] airwallex: ok (528 jobs, 2 UAE)",
     "[ashby] alloy: HTTP 404",
     "[ashby] belo: HTTP 404",
     "[ashby] bitso: HTTP 404",
@@ -246,7 +235,7 @@
     "[ashby] nymcard: HTTP 404",
     "[ashby] onfido: HTTP 404",
     "[ashby] persona: ok (9 jobs, 0 UAE)",
-    "[ashby] ramp: ok (184 jobs, 0 UAE)",
+    "[ashby] ramp: ok (185 jobs, 0 UAE)",
     "[ashby] ripio: HTTP 404",
     "[ashby] sardine: ok (34 jobs, 1 UAE)",
     "[ashby] socure: ok (69 jobs, 0 UAE)",
@@ -259,12 +248,12 @@
     "[ashby] veriff: HTTP 404",
     "[ashby] ziina: ok (10 jobs, 10 UAE)",
     "[ashby] zodia: HTTP 404",
-    "[board] bayt-head-aml: ok via r.jina.ai (1 in-scope lines)",
-    "[board] bayt-head-compliance: ok via r.jina.ai (1 in-scope lines)",
+    "[board] bayt-head-aml: FAILED (datacenter IP blocked; proxies unavailable)",
+    "[board] bayt-head-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
     "[board] bayt-mlro: FAILED (datacenter IP blocked; proxies unavailable)",
     "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
     "[board] gulftalent-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] naukrigulf-compliance: ok via r.jina.ai (14 in-scope lines)",
+    "[board] naukrigulf-compliance: ok via r.jina.ai (15 in-scope lines)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
     "[greenhouse] airwallexglobal: HTTP 404",
@@ -274,11 +263,11 @@
     "[greenhouse] axitrader: HTTP 404",
     "[greenhouse] baraka: HTTP 404",
     "[greenhouse] bayut: HTTP 404",
-    "[greenhouse] binance: ok (239 jobs, 51 UAE)",
+    "[greenhouse] binance: ok (235 jobs, 50 UAE)",
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
     "[greenhouse] bitgo: ok (51 jobs, 0 UAE)",
-    "[greenhouse] bybit: ok (168 jobs, 67 UAE)",
+    "[greenhouse] bybit: ok (169 jobs, 67 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
     "[greenhouse] chainalysis: HTTP 404",
@@ -294,7 +283,7 @@
     "[greenhouse] du-telecom: HTTP 404",
     "[greenhouse] dubizzle: HTTP 404",
     "[greenhouse] e-and: HTTP 404",
-    "[greenhouse] ebury: ok (182 jobs, 2 UAE)",
+    "[greenhouse] ebury: ok (191 jobs, 4 UAE)",
     "[greenhouse] emiratesnbdgroup: HTTP 404",
     "[greenhouse] etisalat: HTTP 404",
     "[greenhouse] exness: HTTP 404",
@@ -314,7 +303,7 @@
     "[greenhouse] huda: HTTP 404",
     "[greenhouse] ifxpayments: HTTP 404",
     "[greenhouse] ig-group: HTTP 404",
-    "[greenhouse] imc: ok (138 jobs, 0 UAE)",
+    "[greenhouse] imc: ok (137 jobs, 0 UAE)",
     "[greenhouse] interactivebrokers: HTTP 404",
     "[greenhouse] investcorp: HTTP 404",
     "[greenhouse] keyrock: HTTP 404",
@@ -331,11 +320,11 @@
     "[greenhouse] network-international: HTTP 404",
     "[greenhouse] nium: HTTP 404",
     "[greenhouse] noon: HTTP 404",
-    "[greenhouse] okx: ok (401 jobs, 2 UAE)",
+    "[greenhouse] okx: ok (403 jobs, 2 UAE)",
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
-    "[greenhouse] payoneer: ok (93 jobs, 0 UAE)",
+    "[greenhouse] payoneer: ok (94 jobs, 0 UAE)",
     "[greenhouse] paysafe: HTTP 404",
     "[greenhouse] pepperstone: HTTP 404",
     "[greenhouse] pinelabs: HTTP 404",
@@ -352,15 +341,15 @@
     "[greenhouse] shuaacapital: HTTP 404",
     "[greenhouse] space42: HTTP 404",
     "[greenhouse] stashaway: HTTP 404",
-    "[greenhouse] stripe: ok (734 jobs, 0 UAE)",
+    "[greenhouse] stripe: ok (737 jobs, 0 UAE)",
     "[greenhouse] swissquote: HTTP 404",
     "[greenhouse] swvl: HTTP 404",
     "[greenhouse] tabby: HTTP 404",
     "[greenhouse] talabat: HTTP 404",
-    "[greenhouse] tamara: ok (39 jobs, 9 UAE)",
+    "[greenhouse] tamara: ok (42 jobs, 9 UAE)",
     "[greenhouse] telr: HTTP 404",
     "[greenhouse] thinkmarkets: ok (0 jobs, 0 UAE)",
-    "[greenhouse] thunes: ok (39 jobs, 1 UAE)",
+    "[greenhouse] thunes: ok (40 jobs, 1 UAE)",
     "[greenhouse] tickmill: HTTP 404",
     "[greenhouse] wintermutetrading: HTTP 404",
     "[greenhouse] wioBank: HTTP 404",
@@ -372,7 +361,7 @@
     "[lever] bitfury: HTTP 404",
     "[lever] bitoasis: HTTP 404",
     "[lever] bitpanda: HTTP 404",
-    "[lever] capital: ok (35 jobs, 3 UAE)",
+    "[lever] capital: ok (34 jobs, 3 UAE)",
     "[lever] careem: HTTP 404",
     "[lever] cashew: HTTP 404",
     "[lever] complyadvantage: HTTP 404",
@@ -445,18 +434,18 @@
     "[workable] telr: HTTP 404",
     "[workable] wio: ok (0 jobs, 0 UAE)",
     "[workable] yallacompare: ok (0 jobs, 0 UAE)",
-    "[workday] aig/AIG: ok (20 jobs, 1 UAE)",
+    "[workday] aig/AIG: no reachable endpoint",
     "[workday] aon/Aon: no reachable endpoint",
     "[workday] baml/BankofAmerica: no reachable endpoint",
     "[workday] barclays/External: no reachable endpoint",
-    "[workday] citi/2: ok (20 jobs, 0 UAE)",
+    "[workday] citi/2: no reachable endpoint",
     "[workday] db/DBWebsite: no reachable endpoint",
     "[workday] gs/Goldman: no reachable endpoint",
     "[workday] hsbc/External: no reachable endpoint",
     "[workday] jpmc/jpmc: no reachable endpoint",
     "[workday] kpmg/KPMG: no reachable endpoint",
     "[workday] marsh/MMC: no reachable endpoint",
-    "[workday] mastercard/CorporateCareers: ok (20 jobs, 1 UAE)",
+    "[workday] mastercard/CorporateCareers: no reachable endpoint",
     "[workday] mufg/MUFG: no reachable endpoint",
     "[workday] natwest/NatWest: no reachable endpoint",
     "[workday] pwc/Global_Experienced_Careers: no reachable endpoint",
