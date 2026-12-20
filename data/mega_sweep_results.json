@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-19T09:56:55.396556+00:00",
+  "run_utc": "2026-12-20T09:59:53.219151+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-12",
+  "cutoff": "2026-12-13",
   "platforms_in_registry": 71,
   "employers_probed": 358,
   "tenant_probes": 67347,
-  "employers_with_ats": 102,
+  "employers_with_ats": 100,
   "hits": [
     {
-      "platform": "greenhouse-embed",
+      "platform": "greenhouse",
       "employer": "Coinbase",
       "sector": "crypto",
       "title": "Senior Compliance Asssociate",
@@ -17,7 +17,7 @@
       "posted_date": "2026-12-15",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "platform": "greenhouse",
@@ -29,7 +29,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 8
+      "age_days": 9
     },
     {
       "platform": "greenhouse",
@@ -41,7 +41,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "platform": "greenhouse",
@@ -53,7 +53,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 18
+      "age_days": 19
     },
     {
       "platform": "greenhouse",
@@ -65,7 +65,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 23
+      "age_days": 24
     },
     {
       "platform": "greenhouse",
@@ -77,7 +77,7 @@
       "posted_date": "2026-11-24",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 24
+      "age_days": 25
     },
     {
       "platform": "greenhouse",
@@ -89,7 +89,7 @@
       "posted_date": "2026-11-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 30
+      "age_days": 31
     },
     {
       "platform": "greenhouse",
@@ -101,7 +101,7 @@
       "posted_date": "2026-11-13",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 35
+      "age_days": 36
     },
     {
       "platform": "greenhouse",
@@ -113,7 +113,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 39
+      "age_days": 40
     },
     {
       "platform": "greenhouse",
@@ -125,7 +125,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 40
+      "age_days": 41
     },
     {
       "platform": "greenhouse",
@@ -137,7 +137,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 57
+      "age_days": 58
     },
     {
       "platform": "greenhouse",
@@ -149,10 +149,10 @@
       "posted_date": "2026-10-21",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 58
+      "age_days": 59
     },
     {
-      "platform": "greenhouse-embed",
+      "platform": "greenhouse",
       "employer": "Coinbase",
       "sector": "crypto",
       "title": "Money Laundering Reporting Officer, ADGM",
@@ -161,7 +161,7 @@
       "posted_date": "2026-09-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 80
+      "age_days": 81
     },
     {
       "platform": "global:workable-global",
@@ -204,7 +204,7 @@
     "[global:workable-global] ok (20 jobs, 2 UAE compliance)",
     "[global:themuse] unavailable (HTTP 404)",
     "[global:arbeitnow] ok (300 jobs, 0 UAE compliance)",
-    "[global:remotive] ok (13 jobs, 0 UAE compliance)",
+    "[global:remotive] ok (14 jobs, 0 UAE compliance)",
     "[global:jobicy] ok (100 jobs, 0 UAE compliance)",
     "[global:himalayas] ok (20 jobs, 0 UAE compliance)",
     "[global:hub71-getro] unavailable (HTTP 404)",
@@ -212,22 +212,21 @@
     "[greenhouse] National Bank of Fujairah (national): FOUND 6 jobs, 0 UAE compliance",
     "[greenhouse-embed] National Bank of Fujairah (national): FOUND 6 jobs, 0 UAE compliance",
     "[bamboohr] Liv Bank (liv): FOUND 3 jobs, 0 UAE compliance",
-    "[eightfold] HSBC (hsbc): FOUND 10 jobs, 0 UAE compliance",
     "[ashby] Julius Baer (julius): FOUND 6 jobs, 0 UAE compliance",
     "[personio] Julius Baer (julius): FOUND 5 jobs, 0 UAE compliance",
     "[bamboohr] Arqaam Capital (arqaamcapital): FOUND 4 jobs, 0 UAE compliance",
-    "[greenhouse] Binance (binance): FOUND 232 jobs, 9 UAE compliance",
-    "[greenhouse-embed] Binance (binance): FOUND 232 jobs, 9 UAE compliance",
+    "[greenhouse] Binance (binance): FOUND 231 jobs, 9 UAE compliance",
+    "[greenhouse-embed] Binance (binance): FOUND 231 jobs, 9 UAE compliance",
     "[smartrecruiters] Binance (binance): FOUND 4 jobs, 0 UAE compliance",
     "[lever] Binance (binance): FOUND 4 jobs, 0 UAE compliance",
-    "[greenhouse] Bybit (bybit): FOUND 168 jobs, 2 UAE compliance",
-    "[greenhouse-embed] Bybit (bybit): FOUND 168 jobs, 2 UAE compliance",
-    "[greenhouse] OKX (okx): FOUND 413 jobs, 0 UAE compliance",
-    "[greenhouse-embed] OKX (okx): FOUND 413 jobs, 0 UAE compliance",
+    "[greenhouse] Bybit (bybit): FOUND 171 jobs, 2 UAE compliance",
+    "[greenhouse-embed] Bybit (bybit): FOUND 171 jobs, 2 UAE compliance",
+    "[greenhouse] OKX (okx): FOUND 412 jobs, 0 UAE compliance",
+    "[greenhouse-embed] OKX (okx): FOUND 412 jobs, 0 UAE compliance",
     "[pinpoint] Kraken (kraken): FOUND 4 jobs, 0 UAE compliance",
     "[recruitee] Bitfinex (bitfinex): FOUND 9 jobs, 0 UAE compliance",
-    "[greenhouse-embed] Coinbase (coinbase): FOUND 221 jobs, 2 UAE compliance",
     "[greenhouse] Coinbase (coinbase): FOUND 221 jobs, 2 UAE compliance",
+    "[greenhouse-embed] Coinbase (coinbase): FOUND 221 jobs, 2 UAE compliance",
     "[ashby] Circle (circle): FOUND 4 jobs, 0 UAE compliance",
     "[pinpoint] Circle (circle): FOUND 1 jobs, 0 UAE compliance",
     "[greenhouse] Ripple (ripple): FOUND 99 jobs, 0 UAE compliance",
@@ -253,8 +252,8 @@
     "[greenhouse] Flowdesk (flowdesk): FOUND 8 jobs, 0 UAE compliance",
     "[greenhouse-embed] Flowdesk (flowdesk): FOUND 8 jobs, 0 UAE compliance",
     "[smartrecruiters] Flowdesk (flowdesk): FOUND 2 jobs, 0 UAE compliance",
-    "[greenhouse] B2C2 (b2c2): FOUND 4 jobs, 0 UAE compliance",
     "[greenhouse-embed] B2C2 (b2c2): FOUND 4 jobs, 0 UAE compliance",
+    "[greenhouse] B2C2 (b2c2): FOUND 4 jobs, 0 UAE compliance",
     "[ashby] Rain (rain): FOUND 46 jobs, 0 UAE compliance",
     "[ashby] Hex Trust (hex): FOUND 41 jobs, 0 UAE compliance",
     "[recruitee] Tether (tether): FOUND 199 jobs, 1 UAE compliance",
@@ -262,13 +261,13 @@
     "[greenhouse-embed] Securitize (securitize): FOUND 9 jobs, 0 UAE compliance",
     "[greenhouse] Ondo Finance (ondofinance): FOUND 21 jobs, 0 UAE compliance",
     "[greenhouse-embed] Ondo Finance (ondofinance): FOUND 21 jobs, 0 UAE compliance",
+    "[lever] Crypto Finance (crypto): FOUND 105 jobs, 0 UAE compliance",
     "[greenhouse] Bitpanda (bitpanda): FOUND 24 jobs, 0 UAE compliance",
     "[greenhouse-embed] Bitpanda (bitpanda): FOUND 24 jobs, 0 UAE compliance",
-    "[lever] Crypto Finance (crypto): FOUND 102 jobs, 0 UAE compliance",
-    "[greenhouse-embed] Stripe (stripe): FOUND 741 jobs, 0 UAE compliance",
     "[greenhouse] Stripe (stripe): FOUND 741 jobs, 0 UAE compliance",
-    "[greenhouse] Adyen (adyen): FOUND 206 jobs, 0 UAE compliance",
-    "[greenhouse-embed] Adyen (adyen): FOUND 206 jobs, 0 UAE compliance",
+    "[greenhouse-embed] Stripe (stripe): FOUND 741 jobs, 0 UAE compliance",
+    "[greenhouse] Adyen (adyen): FOUND 207 jobs, 0 UAE compliance",
+    "[greenhouse-embed] Adyen (adyen): FOUND 207 jobs, 0 UAE compliance",
     "[lever] Nium (nium): FOUND 40 jobs, 0 UAE compliance",
     "[pinpoint] Nium (nium): FOUND 4 jobs, 0 UAE compliance",
     "[greenhouse] Thunes (thunes): FOUND 40 jobs, 0 UAE compliance",
@@ -287,8 +286,8 @@
     "[pinpoint] Ziina (ziina): FOUND 3 jobs, 0 UAE compliance",
     "[bamboohr] Mamo (mamo): FOUND 4 jobs, 0 UAE compliance",
     "[pinpoint] Tabby (tabby): FOUND 40 jobs, 0 UAE compliance",
-    "[greenhouse] Tamara (tamara): FOUND 42 jobs, 0 UAE compliance",
-    "[greenhouse-embed] Tamara (tamara): FOUND 42 jobs, 0 UAE compliance",
+    "[greenhouse] Tamara (tamara): FOUND 41 jobs, 0 UAE compliance",
+    "[greenhouse-embed] Tamara (tamara): FOUND 41 jobs, 0 UAE compliance",
     "[greenhouse] Tamara (tamaragroup): FOUND 2 jobs, 0 UAE compliance",
     "[greenhouse-embed] Tamara (tamaragroup): FOUND 2 jobs, 0 UAE compliance",
     "[pinpoint] NymCard (nymcard): FOUND 4 jobs, 0 UAE compliance",
@@ -317,8 +316,8 @@
     "[recruitee] GTN (gtn): FOUND 7 jobs, 0 UAE compliance",
     "[ashby] Thndr (thndr): FOUND 15 jobs, 0 UAE compliance",
     "[pinpoint] Thndr (thndr): FOUND 3 jobs, 0 UAE compliance",
-    "[greenhouse] International Holding Company (international): FOUND 1 jobs, 0 UAE compliance",
     "[greenhouse-embed] International Holding Company (international): FOUND 1 jobs, 0 UAE compliance",
+    "[greenhouse] International Holding Company (international): FOUND 1 jobs, 0 UAE compliance",
     "[bamboohr] BlackRock (blackrock): FOUND 4 jobs, 0 UAE compliance",
     "[pinpoint] Schroders (schroders): FOUND 5 jobs, 0 UAE compliance",
     "[bamboohr] Amundi (amundi): FOUND 4 jobs, 0 UAE compliance",
@@ -326,7 +325,7 @@
     "[ashby] Union Insurance (union): FOUND 2 jobs, 0 UAE compliance",
     "[greenhouse] RAK Insurance (rak): FOUND 9 jobs, 0 UAE compliance",
     "[greenhouse-embed] RAK Insurance (rak): FOUND 9 jobs, 0 UAE compliance",
-    "[bamboohr] Gallagher (gallagher): FOUND 22 jobs, 0 UAE compliance",
+    "[bamboohr] Gallagher (gallagher): FOUND 23 jobs, 0 UAE compliance",
     "[greenhouse] Nasdaq Dubai (nasdaq): FOUND 136 jobs, 0 UAE compliance",
     "[greenhouse-embed] Nasdaq Dubai (nasdaq): FOUND 136 jobs, 0 UAE compliance",
     "[pinpoint] KPMG (kpmg): FOUND 5 jobs, 0 UAE compliance",
@@ -352,7 +351,6 @@
     "[lever] Oliver Wyman (oliverwyman): FOUND 2 jobs, 0 UAE compliance",
     "[greenhouse] Oliver Wyman (oliver): FOUND 43 jobs, 0 UAE compliance",
     "[greenhouse-embed] Oliver Wyman (oliver): FOUND 43 jobs, 0 UAE compliance",
-    "[recruitee] Protiviti (protiviti): FOUND 6 jobs, 0 UAE compliance",
     "[lever] Aldar (aldar): FOUND 18 jobs, 0 UAE compliance",
     "[greenhouse] Landmark Group (landmark): FOUND 1 jobs, 0 UAE compliance",
     "[greenhouse-embed] Landmark Group (landmark): FOUND 1 jobs, 0 UAE compliance",
@@ -363,11 +361,11 @@
     "[recruitee] e& (egroup): FOUND 41 jobs, 0 UAE compliance",
     "[greenhouse] Careem (careem): FOUND 7 jobs, 0 UAE compliance",
     "[greenhouse-embed] Careem (careem): FOUND 7 jobs, 0 UAE compliance",
-    "[greenhouse] Deliveroo (deliveroo): FOUND 188 jobs, 0 UAE compliance",
     "[ashby] Deliveroo (deliveroo): FOUND 10 jobs, 0 UAE compliance",
+    "[greenhouse] Deliveroo (deliveroo): FOUND 188 jobs, 0 UAE compliance",
     "[greenhouse-embed] Deliveroo (deliveroo): FOUND 188 jobs, 0 UAE compliance",
-    "[bamboohr] Bayut (bayut): FOUND 3 jobs, 0 UAE compliance",
     "[recruitee] Property Finder (property): FOUND 13 jobs, 0 UAE compliance",
+    "[bamboohr] Bayut (bayut): FOUND 3 jobs, 0 UAE compliance",
     "[pinpoint] Tabby (tabby): FOUND 40 jobs, 0 UAE compliance",
     "[ashby] Astra Tech (astra): FOUND 5 jobs, 0 UAE compliance",
     "[bamboohr] Astra Tech (astra): FOUND 1 jobs, 0 UAE compliance",
@@ -382,20 +380,19 @@
     "[greenhouse] Spencer Stuart (spencer): FOUND 3 jobs, 0 UAE compliance",
     "[greenhouse-embed] Spencer Stuart (spencer): FOUND 3 jobs, 0 UAE compliance",
     "[bamboohr] BAC Middle East (bac): FOUND 4 jobs, 0 UAE compliance",
-    "[bamboohr] Hudson (hudson): FOUND 50 jobs, 0 UAE compliance",
-    "[smartrecruiters] Hudson (hudsongroup): FOUND 1 jobs, 0 UAE compliance"
+    "[smartrecruiters] Hudson (hudsongroup): FOUND 1 jobs, 0 UAE compliance",
+    "[bamboohr] Hudson (hudson): FOUND 50 jobs, 0 UAE compliance"
   ],
   "platform_yield": {
     "bamboohr": 24,
     "greenhouse": 39,
     "greenhouse-embed": 39,
-    "eightfold": 1,
     "ashby": 16,
     "personio": 2,
     "smartrecruiters": 7,
     "lever": 7,
     "pinpoint": 21,
-    "recruitee": 12,
+    "recruitee": 11,
     "careersite-generic": 4,
     "breezy": 4
   }
