@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-19T09:46:52.399872+00:00",
-  "cutoff": "2026-12-12",
+  "run_utc": "2026-12-20T09:51:12.357992+00:00",
+  "cutoff": "2026-12-13",
   "window_days": 7,
   "hits": [
     {
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-09",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "platform": "oracle-hcm",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-04",
       "evidence": "Oracle HCM PostedDate",
       "in_window": false,
-      "age_days": 15
+      "age_days": 16
     }
   ],
   "log": [
