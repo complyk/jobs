@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-19T09:42:31.473551+00:00",
+  "run_utc": "2026-12-20T09:47:40.413499+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-12",
+  "cutoff": "2026-12-13",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-15",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 8
+      "age_days": 9
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 18
+      "age_days": 19
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 23
+      "age_days": 24
     },
     {
       "source": "greenhouse",
@@ -67,7 +67,7 @@
       "posted_date": "2026-11-24",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 24
+      "age_days": 25
     },
     {
       "source": "greenhouse",
@@ -78,7 +78,7 @@
       "posted_date": "2026-11-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 30
+      "age_days": 31
     },
     {
       "source": "greenhouse",
@@ -89,7 +89,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 39
+      "age_days": 40
     },
     {
       "source": "lever",
@@ -100,7 +100,7 @@
       "posted_date": "2026-11-04",
       "evidence": "Lever createdAt",
       "in_window": false,
-      "age_days": 44
+      "age_days": 45
     },
     {
       "source": "greenhouse",
@@ -111,7 +111,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 57
+      "age_days": 58
     },
     {
       "source": "greenhouse",
@@ -122,7 +122,183 @@
       "posted_date": "2026-10-21",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 58
+      "age_days": 59
+    },
+    {
+      "source": "board:bayt-mlro",
+      "company": "bayt",
+      "title": "URL Source: https://www.bayt.com/en/uae/jobs/mlro-jobs/",
+      "location": "UAE",
+      "url": "https://www.bayt.com/favicon.ico",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Manage commercial agreements, ensure compliance with regulations, lead corporate governance, and handle dispute resoluti",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-jobs-in-uae",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Regional Lead Ethics & Compliance(https://www.naukrigulf.com/regional-lead-ethics-compliance-jobs-in-abu-dhabi-uae-in-bo",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/regional-lead-ethics-compliance-jobs-in-abu-dhabi-uae-in-borouge-5-to-10-years-n-cd-10001998-jid-181226501027",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Compliance Manager(https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-lvmh-8-to-10-years-n-cd-10002615-j",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-lvmh-8-to-10-years-n-cd-10002615-jid-151226500992",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "The Compliance Manager ensures product compliance, advises on regulatory processes, and manages a team while possessing",
+      "location": "UAE",
+      "url": "https://static.naukimg.com/ni/nipjp/40005428/40005428_srp.gif",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Compliance Manager / Deputy MLRO (DMLRO) Prypco(https://www.naukrigulf.com/compliance-manager-deputy-mlro-jobs-in-dubai-",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-manager-deputy-mlro-jobs-in-dubai-uae-in-prypco-6-to-11-years-n-cd-40005428-jid-161226500754",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Compliance Manager Client of Betting Jobs(https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-client-of-b",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-manager-jobs-in-dubai-uae-in-client-of-betting-jobs-1-to-6-years-n-cd-50000311-jid-161226500435",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Compliance Manager & MLRO Creation Business Consultants(https://www.naukrigulf.com/compliance-manager-mlro-jobs-in-dubai",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/compliance-manager-mlro-jobs-in-dubai-uae-in-creation-business-consultants-5-to-10-years-n-cd-40000796-jid-011226501289",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:naukrigulf-compliance",
+      "company": "naukrigulf",
+      "title": "Senior Compliance Officer(https://www.naukrigulf.com/senior-compliance-officer-jobs-in-sharjah-uae-in-dicetek-llc-3-to-8",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/senior-compliance-officer-jobs-in-sharjah-uae-in-dicetek-llc-3-to-8-years-m-cd-41691-jid-201126000162",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Head of Compliance(https://www.gulftalent.com/uae/jobs/head-of-compliance-664080)!Image 6: Easy Apply(https://www.gulf",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-664080",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253)!Image 8:",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250)!Image 10",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Head of Compliance(https://www.gulftalent.com/uae/jobs/head-of-compliance-638249)!Image 12: Easy Apply(https://www.gul",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-638249",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Compliance Manager (Insurance Brokerage)(https://www.gulftalent.com/uae/jobs/compliance-manager-insurance-brokerage-66",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/compliance-manager-insurance-brokerage-666051",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Head of Legal and Compliance(https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670) Weekday AI | Dub",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:gulftalent-compliance",
+      "company": "gulftalent",
+      "title": "| Compliance Manager(https://www.gulftalent.com/uae/jobs/compliance-manager-650627) Emirates Investment Authority | Abu",
+      "location": "UAE",
+      "url": "https://www.gulftalent.com/uae/jobs/compliance-manager-650627",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
     }
   ],
   "log": [
@@ -150,7 +326,7 @@
     "[ashby] ramp: ok (183 jobs, 0 UAE)",
     "[ashby] ripio: HTTP 404",
     "[ashby] sardine: ok (33 jobs, 1 UAE)",
-    "[ashby] socure: ok (70 jobs, 0 UAE)",
+    "[ashby] socure: ok (69 jobs, 0 UAE)",
     "[ashby] sumsub: HTTP 404",
     "[ashby] tabby: HTTP 404",
     "[ashby] tarabut: HTTP 404",
@@ -160,12 +336,12 @@
     "[ashby] veriff: HTTP 404",
     "[ashby] ziina: ok (10 jobs, 10 UAE)",
     "[ashby] zodia: HTTP 404",
-    "[board] bayt-head-aml: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] bayt-head-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] bayt-mlro: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] efc-uae: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] gulftalent-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] naukrigulf-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
+    "[board] bayt-head-aml: ok via r.jina.ai (1 in-scope lines)",
+    "[board] bayt-head-compliance: ok via r.jina.ai (1 in-scope lines)",
+    "[board] bayt-mlro: ok via r.jina.ai (1 in-scope lines)",
+    "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
+    "[board] gulftalent-compliance: ok via r.jina.ai (7 in-scope lines)",
+    "[board] naukrigulf-compliance: ok via r.jina.ai (8 in-scope lines)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
     "[greenhouse] airwallexglobal: HTTP 404",
@@ -175,11 +351,11 @@
     "[greenhouse] axitrader: HTTP 404",
     "[greenhouse] baraka: HTTP 404",
     "[greenhouse] bayut: HTTP 404",
-    "[greenhouse] binance: ok (232 jobs, 52 UAE)",
+    "[greenhouse] binance: ok (231 jobs, 52 UAE)",
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
     "[greenhouse] bitgo: ok (50 jobs, 0 UAE)",
-    "[greenhouse] bybit: ok (168 jobs, 66 UAE)",
+    "[greenhouse] bybit: ok (171 jobs, 69 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
     "[greenhouse] chainalysis: HTTP 404",
@@ -232,7 +408,7 @@
     "[greenhouse] network-international: HTTP 404",
     "[greenhouse] nium: HTTP 404",
     "[greenhouse] noon: HTTP 404",
-    "[greenhouse] okx: ok (413 jobs, 2 UAE)",
+    "[greenhouse] okx: ok (412 jobs, 2 UAE)",
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
@@ -258,7 +434,7 @@
     "[greenhouse] swvl: HTTP 404",
     "[greenhouse] tabby: HTTP 404",
     "[greenhouse] talabat: HTTP 404",
-    "[greenhouse] tamara: ok (42 jobs, 12 UAE)",
+    "[greenhouse] tamara: ok (41 jobs, 12 UAE)",
     "[greenhouse] telr: HTTP 404",
     "[greenhouse] thinkmarkets: ok (0 jobs, 0 UAE)",
     "[greenhouse] thunes: ok (40 jobs, 1 UAE)",
