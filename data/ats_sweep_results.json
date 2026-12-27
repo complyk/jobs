@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-26T10:41:12.849066+00:00",
+  "run_utc": "2026-12-27T10:46:12.205269+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-19",
+  "cutoff": "2026-12-20",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-22",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 4
+      "age_days": 5
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 7
+      "age_days": 8
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-12-15",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 15
+      "age_days": 16
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 17
+      "age_days": 18
     },
     {
       "source": "greenhouse",
@@ -67,7 +67,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 25
+      "age_days": 26
     },
     {
       "source": "greenhouse",
@@ -78,7 +78,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 30
+      "age_days": 31
     },
     {
       "source": "greenhouse",
@@ -89,7 +89,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 46
+      "age_days": 47
     },
     {
       "source": "lever",
@@ -100,7 +100,7 @@
       "posted_date": "2026-11-04",
       "evidence": "Lever createdAt",
       "in_window": false,
-      "age_days": 52
+      "age_days": 53
     },
     {
       "source": "greenhouse",
@@ -111,7 +111,7 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 64
+      "age_days": 65
     },
     {
       "source": "greenhouse",
@@ -122,7 +122,51 @@
       "posted_date": "2026-10-21",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 65
+      "age_days": 66
+    },
+    {
+      "source": "board:bayt-head-compliance",
+      "company": "bayt",
+      "title": "URL Source: https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
+      "location": "UAE",
+      "url": "https://www.bayt.com/favicon.ico",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:bayt-head-compliance",
+      "company": "bayt",
+      "title": "3.   Once browser extensions are disabled, refresh this page(https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/).",
+      "location": "UAE",
+      "url": "https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:bayt-head-aml",
+      "company": "bayt",
+      "title": "3.   Once browser extensions are disabled, refresh this page(https://www.bayt.com/en/uae/jobs/head-of-aml-jobs/).",
+      "location": "UAE",
+      "url": "https://www.bayt.com/en/uae/jobs/head-of-aml-jobs/",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
+    },
+    {
+      "source": "board:bayt-mlro",
+      "company": "bayt",
+      "title": "3.   Once browser extensions are disabled, refresh this page(https://www.bayt.com/en/uae/jobs/mlro-jobs/).",
+      "location": "UAE",
+      "url": "https://www.bayt.com/en/uae/jobs/mlro-jobs/",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
     }
   ],
   "log": [
@@ -160,11 +204,11 @@
     "[ashby] veriff: HTTP 404",
     "[ashby] ziina: ok (10 jobs, 10 UAE)",
     "[ashby] zodia: HTTP 404",
-    "[board] bayt-head-aml: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] bayt-head-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] bayt-mlro: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] efc-uae: FAILED (datacenter IP blocked; proxies unavailable)",
-    "[board] gulftalent-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
+    "[board] bayt-head-aml: ok via r.jina.ai (3 in-scope lines)",
+    "[board] bayt-head-compliance: ok via r.jina.ai (3 in-scope lines)",
+    "[board] bayt-mlro: ok via r.jina.ai (3 in-scope lines)",
+    "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
+    "[board] gulftalent-compliance: ok via r.jina.ai (0 in-scope lines)",
     "[board] naukrigulf-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
@@ -236,7 +280,7 @@
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
-    "[greenhouse] payoneer: ok (107 jobs, 0 UAE)",
+    "[greenhouse] payoneer: ok (106 jobs, 0 UAE)",
     "[greenhouse] paysafe: HTTP 404",
     "[greenhouse] pepperstone: HTTP 404",
     "[greenhouse] pinelabs: HTTP 404",
@@ -273,7 +317,7 @@
     "[lever] bitfury: HTTP 404",
     "[lever] bitoasis: HTTP 404",
     "[lever] bitpanda: HTTP 404",
-    "[lever] capital: ok (39 jobs, 3 UAE)",
+    "[lever] capital: ok (38 jobs, 3 UAE)",
     "[lever] careem: HTTP 404",
     "[lever] cashew: HTTP 404",
     "[lever] complyadvantage: HTTP 404",
