@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-31T11:41:58.070020+00:00",
+  "run_utc": "2027-01-01T11:55:42.037833+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-24",
+  "cutoff": "2026-12-25",
   "hits": [
     {
       "source": "greenhouse",
@@ -12,7 +12,7 @@
       "posted_date": "2026-12-30",
       "evidence": "Greenhouse first_published",
       "in_window": true,
-      "age_days": 0
+      "age_days": 1
     },
     {
       "source": "greenhouse",
@@ -23,7 +23,7 @@
       "posted_date": "2026-12-22",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 9
+      "age_days": 10
     },
     {
       "source": "greenhouse",
@@ -34,7 +34,7 @@
       "posted_date": "2026-12-18",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 12
+      "age_days": 13
     },
     {
       "source": "greenhouse",
@@ -45,7 +45,7 @@
       "posted_date": "2026-12-15",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 15
+      "age_days": 16
     },
     {
       "source": "greenhouse",
@@ -56,7 +56,7 @@
       "posted_date": "2026-12-11",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 20
+      "age_days": 21
     },
     {
       "source": "greenhouse",
@@ -67,7 +67,7 @@
       "posted_date": "2026-12-08",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 22
+      "age_days": 23
     },
     {
       "source": "greenhouse",
@@ -78,7 +78,7 @@
       "posted_date": "2026-11-30",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 30
+      "age_days": 31
     },
     {
       "source": "greenhouse",
@@ -89,7 +89,7 @@
       "posted_date": "2026-11-25",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 35
+      "age_days": 36
     },
     {
       "source": "greenhouse",
@@ -100,7 +100,7 @@
       "posted_date": "2026-11-09",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 51
+      "age_days": 52
     },
     {
       "source": "greenhouse",
@@ -111,124 +111,14 @@
       "posted_date": "2026-10-23",
       "evidence": "Greenhouse first_published",
       "in_window": false,
-      "age_days": 69
-    },
-    {
-      "source": "greenhouse",
-      "company": "binance",
-      "title": "Team Lead \u2014 Compliance Monitoring, Assurance & Testing (CMAT)",
-      "location": "United Arab Emirates",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002226101",
-      "posted_date": "2026-10-21",
-      "evidence": "Greenhouse first_published",
-      "in_window": false,
       "age_days": 70
     },
     {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Compliance Officer/MLRO(https://www.gulftalent.com/uae/jobs/compliance-officer-mlro-669941)!Image 3: Easy Apply(https:",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/compliance-officer-mlro-669941",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance(https://www.gulftalent.com/uae/jobs/head-of-compliance-664080)!Image 10: Easy Apply(https://www.gul",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-664080",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253)!Image 12",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638253",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance \u2013 Islamic Bank(https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250)!Image 14",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-islamic-bank-638250",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Compliance(https://www.gulftalent.com/uae/jobs/head-of-compliance-638249)!Image 16: Easy Apply(https://www.gul",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-compliance-638249",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Food Safety & Halal Compliance Manager(https://www.gulftalent.com/uae/jobs/food-safety-halal-compliance-manager-668335",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/food-safety-halal-compliance-manager-668335",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Compliance Manager (Insurance Brokerage)(https://www.gulftalent.com/uae/jobs/compliance-manager-insurance-brokerage-66",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/compliance-manager-insurance-brokerage-666051",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:gulftalent-compliance",
-      "company": "gulftalent",
-      "title": "| Head of Legal and Compliance(https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670) Weekday AI | Dub",
-      "location": "UAE",
-      "url": "https://www.gulftalent.com/uae/jobs/head-of-legal-and-compliance-665670",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:bayt-head-compliance",
+      "source": "board:bayt-head-aml",
       "company": "bayt",
-      "title": "URL Source: https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
+      "title": "URL Source: https://www.bayt.com/en/uae/jobs/head-of-aml-jobs/",
       "location": "UAE",
       "url": "https://www.bayt.com/favicon.ico",
-      "posted_date": null,
-      "evidence": "no date in extracted listing",
-      "in_window": false,
-      "age_days": null
-    },
-    {
-      "source": "board:bayt-head-compliance",
-      "company": "bayt",
-      "title": "3.   Once browser extensions are disabled, refresh this page(https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/).",
-      "location": "UAE",
-      "url": "https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
       "posted_date": null,
       "evidence": "no date in extracted listing",
       "in_window": false,
@@ -255,11 +145,22 @@
       "evidence": "no date in extracted listing",
       "in_window": false,
       "age_days": null
+    },
+    {
+      "source": "board:bayt-head-compliance",
+      "company": "bayt",
+      "title": "3.   Once browser extensions are disabled, refresh this page(https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/).",
+      "location": "UAE",
+      "url": "https://www.bayt.com/en/uae/jobs/head-of-compliance-jobs/",
+      "posted_date": null,
+      "evidence": "no date in extracted listing",
+      "in_window": false,
+      "age_days": null
     }
   ],
   "log": [
     "[ashby] LeanTech: ok (4 jobs, 2 UAE)",
-    "[ashby] airwallex: ok (517 jobs, 2 UAE)",
+    "[ashby] airwallex: ok (516 jobs, 2 UAE)",
     "[ashby] alloy: HTTP 404",
     "[ashby] belo: HTTP 404",
     "[ashby] bitso: HTTP 404",
@@ -296,7 +197,7 @@
     "[board] bayt-head-compliance: ok via r.jina.ai (3 in-scope lines)",
     "[board] bayt-mlro: ok via r.jina.ai (3 in-scope lines)",
     "[board] efc-uae: ok via r.jina.ai (0 in-scope lines)",
-    "[board] gulftalent-compliance: ok via r.jina.ai (8 in-scope lines)",
+    "[board] gulftalent-compliance: ok via r.jina.ai (0 in-scope lines)",
     "[board] naukrigulf-compliance: FAILED (datacenter IP blocked; proxies unavailable)",
     "[greenhouse] adcbbank: HTTP 404",
     "[greenhouse] adia: HTTP 404",
@@ -307,11 +208,11 @@
     "[greenhouse] axitrader: HTTP 404",
     "[greenhouse] baraka: HTTP 404",
     "[greenhouse] bayut: HTTP 404",
-    "[greenhouse] binance: ok (243 jobs, 53 UAE)",
+    "[greenhouse] binance: ok (240 jobs, 51 UAE)",
     "[greenhouse] bingx: HTTP 404",
     "[greenhouse] bitget: HTTP 404",
     "[greenhouse] bitgo: ok (53 jobs, 0 UAE)",
-    "[greenhouse] bybit: ok (168 jobs, 66 UAE)",
+    "[greenhouse] bybit: ok (170 jobs, 66 UAE)",
     "[greenhouse] capitalcom: HTTP 404",
     "[greenhouse] careemtech: HTTP 404",
     "[greenhouse] chainalysis: HTTP 404",
@@ -334,7 +235,7 @@
     "[greenhouse] fabbank: HTTP 404",
     "[greenhouse] falconxbravo: HTTP 404",
     "[greenhouse] fetchr: HTTP 404",
-    "[greenhouse] fireblocks: ok (37 jobs, 0 UAE)",
+    "[greenhouse] fireblocks: ok (38 jobs, 0 UAE)",
     "[greenhouse] flowtraders: ok (42 jobs, 0 UAE)",
     "[greenhouse] fxpro: ok (53 jobs, 4 UAE)",
     "[greenhouse] g42ai: HTTP 404",
@@ -364,7 +265,7 @@
     "[greenhouse] network-international: HTTP 404",
     "[greenhouse] nium: HTTP 404",
     "[greenhouse] noon: HTTP 404",
-    "[greenhouse] okx: ok (420 jobs, 2 UAE)",
+    "[greenhouse] okx: ok (421 jobs, 2 UAE)",
     "[greenhouse] optiver: ok (0 jobs, 0 UAE)",
     "[greenhouse] papayaglobal: HTTP 404",
     "[greenhouse] paxosglobal: HTTP 404",
@@ -390,7 +291,7 @@
     "[greenhouse] swvl: HTTP 404",
     "[greenhouse] tabby: HTTP 404",
     "[greenhouse] talabat: HTTP 404",
-    "[greenhouse] tamara: ok (43 jobs, 15 UAE)",
+    "[greenhouse] tamara: ok (44 jobs, 15 UAE)",
     "[greenhouse] telr: HTTP 404",
     "[greenhouse] thinkmarkets: ok (0 jobs, 0 UAE)",
     "[greenhouse] thunes: ok (40 jobs, 1 UAE)",
