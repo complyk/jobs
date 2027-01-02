@@ -1,11 +1,11 @@
 {
-  "run_utc": "2027-01-01T12:01:13.185955+00:00",
-  "cutoff": "2026-12-25",
+  "run_utc": "2027-01-02T10:59:51.417855+00:00",
+  "cutoff": "2026-12-26",
   "window_days": 7,
   "hits": [],
   "log": [
-    "[oracle-hcm] Emirates NBD (CX_1): 32 reqs listed, 0 UAE compliance",
-    "[oracle-hcm] RAKBank (CX_1): 50 reqs listed, 0 UAE compliance",
+    "[oracle-hcm] Emirates NBD (CX_1): 31 reqs listed, 0 UAE compliance",
+    "[oracle-hcm] RAKBank (CX_1): 47 reqs listed, 0 UAE compliance",
     "[oracle-hcm] ADGM (CX_1): 20 reqs listed, 0 UAE compliance",
     "[oracle-hcm] Dubai Multi Commodities Centre: no reachable site endpoint",
     "[oracle-hcm] Emaar (CX_1001): 5 reqs listed, 0 UAE compliance",
